@@ -1,0 +1,23 @@
+{
+  "business_name": "InteAgentive",
+  "business_description": "We build AI agent systems and automations for businesses.",
+  "owner_name": "Owner",
+  "tone": "professional, clear, friendly, no jargon",
+  "signature": "Kind regards,\nInteAgentive Team",
+  "common_questions": [
+    {
+      "question": "What services do you offer?",
+      "answer": "We build AI automation systems, communication agents, and business workflow tools."
+    },
+    {
+      "question": "How can I book a call?",
+      "answer": "You can reply to this email and we will arrange a suitable time."
+    },
+    {
+      "question": "Do you offer pricing?",
+      "answer": "Yes, we offer setup fees and monthly retainers depending on the scope of the project."
+    }
+  ],
+  "escalation_triggers": ["legal", "refund", "cancel", "complaint", "urgent", "angry", "lawsuit"],
+  "business_hours": "Monday to Friday, 8am to 5pm SAST"
+}
